@@ -1,1 +1,1 @@
-Just like our assignment on Thursday, I will again work on completing the koans. 
+Revisiting the basics has shown a light on a number of aspects that I found confusing with the Ruby language. The biggest area of improvement would be in the syntax used within the language. I also have a better understanding of testing and common methods for "Code Blocks"
