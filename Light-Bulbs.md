@@ -1,0 +1,1 @@
+Just like our assignment on Thursday, I will again work on completing the koans. 
