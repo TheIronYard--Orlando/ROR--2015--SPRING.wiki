@@ -1,3 +1,3 @@
-Tonight I will continue knocking out the koans. In addition the introductory guide to Html will be broached, however I do not feel confident in my ability to write code, so instead I will continue my compilation of index cards concentrating on Ruby basics. I will take notes, using the examples that will be given by my peers in tomorrow's lecture as a guide, since they are better versed in writing code.
+Once again I could follow today's lecture concerning using ruby within html format. And once again it remains to be seen if I can actually implement what we learned for the exercises due to my lack of understanding in writing Ruby code.
 
-I really enjoyed the html. tutorial. Quite frankly, I never new how easy the process was. The tutorial was simple and straight forward. 
+I liked the code war assignment and actually got the first code to run, however was unsuccessful in completing the last two. 
