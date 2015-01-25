@@ -1,3 +1,1 @@
-Once again I could follow today's lecture concerning using ruby within html format. And once again it remains to be seen if I can actually implement what we learned for the exercises due to my lack of understanding in writing Ruby code.
-
-I liked the code war assignment and actually got the first code to run, however was unsuccessful in completing the last two. 
+The website design was by far my fav assignment. Mostly because I had no doubt before hand that I could actually complete it. The final product is missing some things though. I accidentally deleted two html tabs in my text editor so could not add links for back, next, and home on the bottom of each page. I can't wait to continue to 'play around' with this html and CSS again.
