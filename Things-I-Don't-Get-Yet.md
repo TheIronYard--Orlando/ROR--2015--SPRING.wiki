@@ -1,1 +1,1 @@
-I tried to utilize the middleman tool however couldn't figure it out. So luckily we were advised that it would be acceptable to build a website using html only if this was our preference. 
+I'm still having trouble downloading and initializing programs into my Fine Apple Product through the terminal. Even with help it took me 3 times to download the NFL stuff this morning. I had to ask for help and once again I get that feeling that I'm being judged as a gorilla who was just given a TV remote. 
