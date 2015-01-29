@@ -1,1 +1,1 @@
-The ONLY positive to come out of today is that I can navigate my files and folders wayyyyyyy better in the terminal. I also have a better understanding on how my files should be organized when completing assignments and ultimately sending them to github.
+I am understanding how there is a hierarchy of classes when building a code model. And how each one feeds the other from a top down perspective.
