@@ -1,1 +1,1 @@
-Finished all the ActiveRecord chapters. Feel understand the concepts however not comfortable enough that I could apply. While I enjoyed working with the class during lab today, I feel guilty as I have nothing to offer and am just writing what everyone else is. 
+Just got through "The First One" tonight. Went very slow and methodical, as I am afraid I'll miss or skip over something and be totally screwed as I found myself in prior projects. 
