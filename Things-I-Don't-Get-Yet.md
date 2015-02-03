@@ -1,1 +1,1 @@
-Just like our morning stand ups, I dread doing this part because I feel I am not making any progress and am just saying the same things over and over again. Still waiting for that moment where it all comes together. Doubt of this occurring grows after each passing day. 
+Implementation of what we have learned is still a concern. The good news is that I have some time to work on this.
