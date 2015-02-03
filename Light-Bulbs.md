@@ -1,1 +1,1 @@
-I am understanding how there is a hierarchy of classes when building a code model. And how each one feeds the other from a top down perspective.
+A realization is that this course is a basic overview of the tools in the industry. And while we will need to master them eventually, the object of the boot camp is just to become familiar with everything by working within each.
