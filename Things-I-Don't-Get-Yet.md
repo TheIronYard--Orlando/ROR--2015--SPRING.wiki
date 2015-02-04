@@ -1,1 +1,1 @@
-Implementation of what we have learned is still a concern. The good news is that I have some time to work on this.
+I can't get things to work in the app without the help of Peter. I can add lines of text, however if I want to add anything with code or has a function, I am still not able to figure out what to link objects to in order to make things work. Ex- drop down box.
