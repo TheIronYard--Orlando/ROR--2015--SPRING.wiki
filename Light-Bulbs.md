@@ -1,1 +1,1 @@
-A realization is that this course is a basic overview of the tools in the industry. And while we will need to master them eventually, the object of the boot camp is just to become familiar with everything by working within each.
+Although I have no idea what I am doing, it is helpful working with Peter when trying to complete assignments. Especially working in the terminal which is something I don't like. Peter has shown me many ways to perform the same functions outside of the terminal which has mad things much easier.
