@@ -1,1 +1,1 @@
-I can't get things to work in the app without the help of Peter. I can add lines of text, however if I want to add anything with code or has a function, I am still not able to figure out what to link objects to in order to make things work. Ex- drop down box.
+I am getting better at finding information using the internet, however I have not been successful in utilizing the info within our assignments. It's getting better however is still frustrating.
