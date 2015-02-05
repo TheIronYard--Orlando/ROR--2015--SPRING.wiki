@@ -1,1 +1,1 @@
-Although I have no idea what I am doing, it is helpful working with Peter when trying to complete assignments. Especially working in the terminal which is something I don't like. Peter has shown me many ways to perform the same functions outside of the terminal which has mad things much easier.
+Coming to the realization that this course's purpose is just to get your feet wet with all the tools and we will spend more time really absorbing and learning the tools when we are placed.
