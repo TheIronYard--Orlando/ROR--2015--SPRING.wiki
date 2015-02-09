@@ -1,1 +1,1 @@
-This is an example of what and how I thought we would be learning in this class!!! Basic introduction with clear and concise definitions with examples. My only complaint is that I wished we had more time to really absorb the information. Unfortunately with the assignments and pace of the course we don't have the time to really study everything in detail.  
+Needed a lot of help from Peter to complete. Can't wait for scaffolding to make this a little easier for myself.
