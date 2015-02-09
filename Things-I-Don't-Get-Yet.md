@@ -1,1 +1,1 @@
-I am getting better at finding information using the internet, however I have not been successful in utilizing the info within our assignments. It's getting better however is still frustrating.
+Still need a lot of assistance (ie. notes, books, internets, etc.) Still don't have a fluent ability to use Ruby, or organize it without a lot of help.
