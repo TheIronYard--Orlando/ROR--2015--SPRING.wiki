@@ -1,1 +1,1 @@
-Coming to the realization that this course's purpose is just to get your feet wet with all the tools and we will spend more time really absorbing and learning the tools when we are placed.
+Coming to the realization that this course's purpose is just to get your feet wet with all the tools and we will spend more time really absorbing and learning the tools when we are placed.It seems to be getting more user friendly with the introduction of each new tool. 
